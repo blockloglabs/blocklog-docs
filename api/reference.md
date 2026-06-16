@@ -7,7 +7,7 @@ Welcome to the Blocklog API Reference. This API is organized around REST. Our AP
 The Blocklog API uses API keys to authenticate requests. You can view and manage your API keys in the Blocklog Dashboard.
 
 ```bash
-curl -H "X-API-Key: YOUR_API_KEY" https://api.blocklog.dev/v1/...
+curl -H "X-API-Key: YOUR_API_KEY" https://blocklogsecurity/api/v1/...
 ```
 
 ## Endpoints
@@ -662,8 +662,8 @@ curl -H "X-API-Key: YOUR_API_KEY" https://api.blocklog.dev/v1/...
 - `causality_type` *any* (optional) 
 - `schema_version` *string* (optional) 
 - `event_version` *string* (optional) 
-- `actor_type` *any* (optional) 
-- `actor_id` *any* (optional) 
+- `agent_type` *any* (optional) 
+- `agent_id` *any* (optional) 
 - `agent_metadata` *object* (optional) 
 
 #### Responses

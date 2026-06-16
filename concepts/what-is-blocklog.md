@@ -16,14 +16,14 @@ Blocklog achieves this through three core mechanisms:
 
 1.  **Cryptographic Chaining:** Every log ingested is hashed together with the previous log in the chain. This means you cannot alter a past log without breaking every subsequent hash in the chain.
 2.  **Merkle Batching:** Logs are periodically sealed into "Batches" using a Merkle tree. This allows for efficient, zero-knowledge proofs that a specific log was part of a specific batch.
-3.  **Blockchain Anchoring:** The Merkle root of a sealed batch is periodically anchored to a public blockchain (e.g., Ethereum). This provides a decentralized, immutable timestamp and proof of existence that even Blocklog administrators cannot forge.
+3.  **Cryptographic Signing:** The Merkle root of a sealed batch is periodically signed with Ed25519 cryptographic signatures. This provides a tamper-evident timestamp and proof of existence that can be independently verified.
 
 ## Core Concepts
 
 To get the most out of Blocklog, familiarize yourself with these core concepts:
 
 -   **[Decision Logging](decision-logging.md):** How to structure your logs for human-in-the-loop (HITL) review and AI agent accountability.
--   **[Anchoring](anchoring.md):** The process of committing your log batches to a public ledger.
+-   **[Signing](signing.md):** The process of cryptographically signing your log batches with Ed25519.
 -   **[Verification](verification.md):** How you, or a third-party auditor, can mathematically verify the integrity of your logs.
 -   **[Audit Trails](audit-trails.md):** How Blocklog tracks internal changes, API key usage, and administrative actions.
 

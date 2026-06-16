@@ -29,7 +29,7 @@ The Blocklog Dashboard provides built-in verification tools. Navigate to any log
 You can programmatically verify a log using the `/verify` endpoint:
 
 ```bash
-curl -X GET "https://api.blocklog.dev/v1/logs/{log_id}/verify" \
+curl -X GET "https://blocklogsecurity/api/v1/logs/{log_id}/verify" \
      -H "X-API-Key: YOUR_API_KEY"
 ```
 
