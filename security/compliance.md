@@ -10,7 +10,7 @@ Blocklog is designed to accelerate and simplify your compliance audits (SOC 2, I
 
 ### HIPAA (Health Insurance Portability and Accountability Act)
 *   **Audit Controls (§ 164.312(b)):** HIPAA requires mechanisms to record and examine access to Electronic Protected Health Information (ePHI). Blocklog provides a tamper-evident audit log of every ePHI access event.
-*   **Integrity (§ 164.312(c)(1)):** Blocklog's hash chaining and anchoring directly satisfy the requirement to implement policies to protect ePHI from improper alteration or destruction.
+*   **Integrity (§ 164.312(c)(1)):** Blocklog's hash chaining directly satisfy the requirement to implement policies to protect ePHI from improper alteration or destruction.
 
 ### AI Risk Management Frameworks (NIST AI RMF)
 *   **Traceability and Transparency:** As autonomous AI agents take actions on behalf of users, regulatory scrutiny is increasing. Blocklog acts as the "flight data recorder" for AI agents, immutably linking the LLM prompt, the context, and the final decision. 
@@ -21,6 +21,6 @@ Instead of manually gathering database dumps and log exports during an audit, Bl
 
 1.  **Grant Access:** Create a read-only `Auditor` role for your external compliance team.
 2.  **Self-Serve Verification:** Auditors can log into the Blocklog Dashboard, view the relevant log batches, and click "Verify". 
-3.  **Independent Verification:** For absolute assurance, auditors can download the cryptographic proof bundles and verify the Merkle roots against the public blockchain using their own independent scripts.
+3.  **Independent Verification:** For absolute assurance, auditors can download the cryptographic proof bundles and verify the Merkle roots using their own independent scripts.
 
 This level of transparency drastically reduces the time and cost associated with evidence collection during an audit.

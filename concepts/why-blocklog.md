@@ -22,7 +22,7 @@ Use Blocklog when the answer to *"Did this really happen?"* has legal, financial
 
 ### Key Differentiators
 
-1.  **Mathematical Certainty:** Blocklog doesn't ask you to trust its administrators. Every log can be independently, mathematically verified via public blockchain anchors.
+1.  **Mathematical Certainty:** Blocklog doesn't ask you to trust its administrators. Every log can be independently, mathematically verified.
 2.  **Chain of Custody:** Blocklog proves not just that a log exists, but the exact sequence of events leading up to it, ensuring an unbroken chain of custody.
 3.  **Zero-Knowledge Proofs:** You can prove to a third-party regulator that a specific event occurred without giving them access to your entire logging database, thanks to Merkle batching.
 

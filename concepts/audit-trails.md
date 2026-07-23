@@ -8,7 +8,7 @@ Blocklog automatically tracks and creates tamper-evident records for all adminis
 
 *   **API Key Management:** Creation, rotation, and revocation of API keys.
 *   **User Management:** User signups, role changes, and logins.
-*   **Company Settings:** Changes to retention policies, anchoring schedules, and webhook configurations.
+*   **Company Settings:** Changes to retention policies and webhook configurations.
 *   **Billing Events:** Upgrades, downgrades, and payment processing events.
 
 ## Why it Matters

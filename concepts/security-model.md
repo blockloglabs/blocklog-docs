@@ -24,7 +24,7 @@ To protect the platform from abuse and ensure availability:
 ## Secret Handling
 
 *   API keys are generated using cryptographically secure random number generators (CSPRNG).
-*   Sensitive configuration values (e.g., Blockchain RPC URLs, Private Keys, JWT Secrets) are injected via environment variables and are never stored in the source code or database.
+*   Sensitive configuration values (e.g. Private Keys, JWT Secrets) are injected via environment variables and are never stored in the source code or database.
 *   Evidence signing keys are securely managed and isolated from general application secrets.
 
 ## Network Security

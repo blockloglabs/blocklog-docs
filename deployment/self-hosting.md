@@ -15,9 +15,6 @@ To run Blocklog in production, you will need:
 - **Redis 6+** for Celery task queuing and distributed rate limiting
 - **Blocklog License Key** — provided after purchase
 
-Blockchain anchoring is **optional**. If enabled, you will additionally need:
-- An EVM-compatible RPC URL (e.g., Infura, Alchemy)
-- A funded Ethereum wallet private key for gas fees
 
 ---
 
@@ -62,9 +59,6 @@ REDIS_URL=redis://redis_host:6379/0
 # CORS — add your dashboard domain here
 CORS_ORIGINS=http://localhost:3000,https://your-dashboard-domain.com
 
-# Blockchain Anchoring (optional — leave blank to disable)
-ANCHORING_ENABLED=false
-RPC_URL=
 ```
 
 > **Security note:** Never store wallet private keys in a `.env` file in production. Use AWS Secrets Manager, HashiCorp Vault, or your cloud provider's secrets service.
@@ -83,7 +77,7 @@ This starts the following services:
 
 - `api` — Core FastAPI application on port 8000
 - `worker` — Celery workers for background tasks (hash chaining, sealing)
-- `beat` — Celery scheduler for periodic batch sealing and anchoring
+- `beat` — Celery scheduler for periodic batch sealing
 - `nginx` — Reverse proxy handling TLS and traffic forwarding
 
 ### 3. Dashboard Setup
@@ -156,21 +150,6 @@ Reference secrets in your ECS task definition or inject via your deployment pipe
 
 ---
 
-## Blockchain Anchoring (Optional)
-
-Anchoring periodically writes Merkle roots to a public blockchain, providing independent tamper-evident proof of log existence.
-
-To enable:
-
-```env
-ANCHORING_ENABLED=true
-RPC_URL=https://eth-mainnet.g.alchemy.com/v2/YOUR_API_KEY
-```
-
-For the wallet private key, use your secrets manager rather than the `.env` file directly. Anchoring is disabled by default. Your audit trails are cryptographically verifiable via hash chaining regardless of whether anchoring is enabled.
-
----
-
 ## Deploying Inside a VPC
 
 Recommended topology:
@@ -191,7 +170,6 @@ Internet
 
 Outbound access is required only for:
 - Blocklog license validation (`licenses.blocklog.dev`) — no log data sent
-- Blockchain anchoring RPC endpoint (only if anchoring is enabled)
 
 All customer log data stays within your subnet.
 
@@ -281,4 +259,4 @@ docker compose restart api
 
 ## Support
 
-For deployment support, contact support@blocklog.dev or open an issue at github.com/blocklog-sec/blocklog-dashboard.
+For deployment support, contact founder@blocklogsecurity.com or open an issue at github.com/blocklog-sec/blocklog-dashboard.

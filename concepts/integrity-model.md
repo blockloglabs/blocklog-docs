@@ -24,13 +24,6 @@ While hash chains are great for internal consistency, they are difficult to veri
 
 Periodically, a set of logs is "sealed" into a batch. A Merkle Tree is constructed from the hashes of these logs. The resulting **Merkle Root** is a single 32-byte hash that mathematically represents every log in that batch. This allows Blocklog to generate extremely lightweight, zero-knowledge proofs demonstrating that a specific log was part of the batch without revealing the contents of the other logs.
 
-## Layer 4: Blockchain Anchoring
-
-The final layer is anchoring. The Merkle Root is submitted as a transaction to a public, decentralized blockchain (e.g., Ethereum). 
-
-Once confirmed, the blockchain provides:
-1. **Decentralized Immutability:** No single entity, not even Blocklog, can rewrite the blockchain's history.
-2. **Cryptographic Timestamping:** The transaction block provides a verifiable timestamp proving the logs existed at that exact moment.
 
 ## Conclusion
 

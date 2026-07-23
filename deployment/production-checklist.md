@@ -10,7 +10,6 @@ Before routing live traffic to a self-hosted Blocklog instance, ensure you have 
 
 ## Security & Secrets
 - [ ] **Secrets Rotated:** `JWT_SECRET_KEY` and `API_KEY_SALT` rotated from defaults to high-entropy strings.
-- [ ] **Wallet Security:** Blockchain private keys injected securely via a secret manager (e.g., AWS Secrets Manager, HashiCorp Vault), never hardcoded.
 - [ ] **Network Isolation:** Database and Redis ports are not exposed to the public internet.
 
 ## Application Configuration

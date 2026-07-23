@@ -17,13 +17,11 @@ If your application signs logs at the source before sending them to Blocklog (us
 ### 3. Merkle Proof Verification (Zero-Knowledge)
 To prove a specific log exists in an anchored batch without revealing the entire batch, Blocklog generates a Merkle Proof. This proof consists of the log's hash and the necessary sibling hashes to reconstruct the Merkle Root.
 
-### 4. Blockchain Verification
-The ultimate proof of integrity involves taking the Merkle Root (verified via the Merkle Proof) and checking that it exists in a specific transaction on a public blockchain.
 
 ## How to Verify a Log
 
 ### Using the Dashboard
-The Blocklog Dashboard provides built-in verification tools. Navigate to any log details page and click **"Verify Integrity"**. The dashboard will automatically fetch the Merkle proof, reconstruct the root, and check the blockchain anchor.
+The Blocklog Dashboard provides built-in verification tools. Navigate to any log details page and click **"Verify Integrity"**. The dashboard will automatically fetch the Merkle proof, reconstruct the root, and check.
 
 ### Using the API
 You can programmatically verify a log using the `/verify` endpoint:
@@ -41,6 +39,5 @@ For true zero-trust verification, you do not need to rely on the Blocklog API.
 1.  **Export the Proof Bundle:** Download the cryptographic proof bundle for a log or batch.
 2.  **Calculate the Hash:** Calculate the SHA-256 hash of the raw log data yourself.
 3.  **Reconstruct the Root:** Use a standard Merkle tree library to apply the sibling hashes from the proof bundle to your log's hash.
-4.  **Query the Blockchain:** Query an independent blockchain node (e.g., via Infura or Alchemy) for the transaction hash provided in the proof bundle. Ensure the reconstructed Merkle root matches the payload of the blockchain transaction.
 
 This offline verification process is the gold standard for compliance and forensic audits.
