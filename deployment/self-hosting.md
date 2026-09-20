@@ -35,7 +35,7 @@ A full self-hosted Blocklog deployment consists of three repos:
 ### 1. Backend Setup
 
 ```bash
-git clone https://github.com/blocklog-sec/blocklog-backend
+git clone https://github.com/blockloglabs/blocklog-backend
 cd blocklog-backend
 cp .env.example .env
 ```
@@ -83,7 +83,7 @@ This starts the following services:
 ### 3. Dashboard Setup
 
 ```bash
-git clone https://github.com/blocklog-sec/blocklog-dashboard
+git clone https://github.com/blockloglabs/blocklog-dashboard
 cd blocklog-dashboard
 cp .env.example .env.local
 ```
@@ -259,4 +259,4 @@ docker compose restart api
 
 ## Support
 
-For deployment support, contact founder@blocklogsecurity.com or open an issue at github.com/blocklog-sec/blocklog-dashboard.
+For deployment support, contact founder@blocklogsecurity.com or open an issue at github.com/blockloglabs/blocklog-dashboard.
